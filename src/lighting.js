@@ -1,0 +1,2 @@
+import * as THREE from 'three';
+export function createLighting(scene){const ambient=new THREE.AmbientLight('#7ab8c7',1.05);scene.add(ambient);const hemi=new THREE.HemisphereLight('#51d9dc','#183d4d',.75);scene.add(hemi);const sun=new THREE.DirectionalLight('#b4ffe9',2.5);sun.position.set(-12,22,8);scene.add(sun);const fill=new THREE.PointLight('#25b5c8',55,65,2);fill.position.set(13,2,-9);scene.add(fill);const glow=new THREE.PointLight('#967cff',18,24,2);glow.position.set(-35,2,-28);scene.add(glow);return{ambient,hemi,sun,fill,glow}}
